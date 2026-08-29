@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="header-content">
+                <p class="welcome">Welcome Back 👋</p>
+                <h1>Task Manager</h1>
+                <p class="subtitle">
+                    Organize your day, one task at a time.
+                </p>
+            </div>
+
+            <div class="header-actions">
+
+                <div class="date-box">
+                    <span id="currentDate"></span>
+                </div>
+
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- Add Task -->
+        <section class="add-task-card">
+
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        maxlength="100"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" id="addTaskBtn">
+                        + Add Task
+                    </button>
+
+                </div>
+
+                <p id="errorMessage" class="error-message"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon">📋</div>
+
+                <div>
+                    <p>Total Tasks</p>
+                    <h3 id="totalTasks">0</h3>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon">⏳</div>
+
+                <div>
+                    <p>Pending</p>
+                    <h3 id="pendingTasks">0</h3>
+                </div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+
+                <div>
+                    <p>Completed</p>
+                    <h3 id="completedTasks">0</h3>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Task Section -->
+        <section class="task-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>My Tasks</h2>
+                    <span id="taskCount">0 tasks</span>
+                </div>
+
+                <button id="clearCompleted" class="clear-btn">
+                    Clear Completed
+                </button>
+
+            </div>
+
+
+            <!-- Search -->
+            <div class="search-box">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search tasks..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <!-- Filters -->
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+
+            <!-- Task List -->
+            <div id="taskList" class="task-list">
+
+                <div id="emptyMessage" class="empty-message">
+
+                    <div class="empty-icon">📝</div>
+
+                    <h3>No tasks yet</h3>
+
+                    <p>
+                        Add your first task to get started!
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                Task Manager • Built with HTML, CSS & JavaScript
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
